@@ -324,8 +324,8 @@ PROJECT_CREATE_REQUEST_EXAMPLES = [
             "tech_stack": ["Python", "FastAPI", "PostgreSQL", "Docker"],
             "links": {
                 "github": "https://github.com/lionel-feliho/isda-simm-margin-engine",
-                "demo": "https://lionel-feliho-isda-simm.com",
-                "docs": "https://lionel-feliho-isda-simm.com/docs",
+                "demo": "https://simm.lionel-feliho.com",
+                "docs": "https://simm.lionel-feliho.com/docs",
             },
             "status": "published",
             "featured": True,
@@ -341,7 +341,7 @@ PROJECT_CREATE_REQUEST_EXAMPLES = [
             "short_desc": "Basel RWA attribution dashboards.",
             "long_desc": "Draft for internal review.",
             "tech_stack": ["Next.js", "Django", "PostgreSQL"],
-            "links": {"demo": "https://lionel-feliho-rwa.com"},
+            "links": {"demo": "https://rwa.lionel-feliho.com"},
             "status": "draft",
             "featured": False,
         },
@@ -360,7 +360,7 @@ PROJECT_UPDATE_REQUEST_EXAMPLES = [
         value={
             "links": {
                 "github": "https://github.com/lionel-feliho/rwa-analytics-portal",
-                "docs": "https://lionel-feliho-rwa.com/docs",
+                "docs": "https://rwa.lionel-feliho.com/docs",
             }
         },
         request_only=True,
@@ -397,8 +397,8 @@ PROJECT_LIST_RESPONSE_EXAMPLES = [
                     "tech_stack": ["Python", "FastAPI", "PostgreSQL", "Docker"],
                     "links": {
                         "github": "https://github.com/lionel-feliho/isda-simm-margin-engine",
-                        "demo": "https://lionel-feliho-isda-simm.com",
-                        "docs": "https://lionel-feliho-isda-simm.com/docs",
+                        "demo": "https://simm.lionel-feliho.com",
+                        "docs": "https://simm.lionel-feliho.com/docs",
                     },
                     "status": "published",
                     "featured": True,
@@ -442,8 +442,8 @@ PROJECT_RETRIEVE_RESPONSE_EXAMPLES = [
             "tech_stack": ["Python", "FastAPI", "PostgreSQL", "Docker"],
             "links": {
                 "github": "https://github.com/lionel-feliho/isda-simm-margin-engine",
-                "demo": "https://lionel-feliho-isda-simm.com",
-                "docs": "https://lionel-feliho-isda-simm.com/docs",
+                "demo": "https://simm.lionel-feliho.com",
+                "docs": "https://simm.lionel-feliho.com/docs",
             },
             "status": "published",
             "featured": True,
@@ -462,7 +462,7 @@ PROJECT_RETRIEVE_RESPONSE_EXAMPLES = [
             "short_desc": "Basel RWA attribution dashboards.",
             "long_desc": "Draft for internal review.",
             "tech_stack": ["Next.js", "Django", "PostgreSQL"],
-            "links": {"demo": "https://lionel-feliho-rwa.com"},
+            "links": {"demo": "https://rwa.lionel-feliho.com"},
             "status": "draft",
             "featured": False,
             "images": [],
@@ -582,9 +582,9 @@ API_ENTRY_CREATE_REQUEST_EXAMPLES = [
         "Active API Entry",
         value={
             "name": "ISDA SIMM API",
-            "subdomain_url": "lionel-feliho-isda-simm.com",
+            "subdomain_url": "simm.lionel-feliho.com",
             "description": "Calculation API for SIMM margin and sensitivity aggregation.",
-            "docs_url": "https://lionel-feliho-isda-simm.com/docs",
+            "docs_url": "https://simm.lionel-feliho.com/docs",
             "github_url": "https://github.com/lionel-feliho/isda-simm-api",
             "status": "active",
         },
@@ -594,9 +594,9 @@ API_ENTRY_CREATE_REQUEST_EXAMPLES = [
         "Inactive API Entry",
         value={
             "name": "RWA API",
-            "subdomain_url": "lionel-feliho-rwa.com",
+            "subdomain_url": "rwa.lionel-feliho.com",
             "description": "RWA metrics and decomposition API.",
-            "docs_url": "https://lionel-feliho-rwa.com/docs",
+            "docs_url": "https://rwa.lionel-feliho.com/docs",
             "github_url": "https://github.com/lionel-feliho/rwa-api",
             "status": "inactive",
         },
@@ -612,7 +612,7 @@ API_ENTRY_UPDATE_REQUEST_EXAMPLES = [
     ),
     OpenApiExample(
         "Update Docs URL",
-        value={"docs_url": "https://lionel-feliho-rwa.com/api-docs"},
+        value={"docs_url": "https://rwa.lionel-feliho.com/docs"},
         request_only=True,
     ),
 ]
@@ -641,9 +641,9 @@ API_ENTRY_LIST_RESPONSE_EXAMPLES = [
                 {
                     "id": 1,
                     "name": "ISDA SIMM API",
-                    "subdomain_url": "lionel-feliho-isda-simm.com",
+                    "subdomain_url": "simm.lionel-feliho.com",
                     "description": "Calculation API for SIMM margin and sensitivity aggregation.",
-                    "docs_url": "https://lionel-feliho-isda-simm.com/docs",
+                    "docs_url": "https://simm.lionel-feliho.com/docs",
                     "github_url": "https://github.com/lionel-feliho/isda-simm-api",
                     "status": "active",
                     "created_at": "2026-03-01T07:00:00Z",
@@ -679,9 +679,9 @@ API_ENTRY_RETRIEVE_RESPONSE_EXAMPLES = [
         value={
             "id": 1,
             "name": "ISDA SIMM API",
-            "subdomain_url": "lionel-feliho-isda-simm.com",
+            "subdomain_url": "simm.lionel-feliho.com",
             "description": "Calculation API for SIMM margin and sensitivity aggregation.",
-            "docs_url": "https://lionel-feliho-isda-simm.com/docs",
+            "docs_url": "https://simm.lionel-feliho.com/docs",
             "github_url": "https://github.com/lionel-feliho/isda-simm-api",
             "status": "active",
             "created_at": "2026-03-01T07:00:00Z",
@@ -694,9 +694,9 @@ API_ENTRY_RETRIEVE_RESPONSE_EXAMPLES = [
         value={
             "id": 3,
             "name": "RWA API",
-            "subdomain_url": "lionel-feliho-rwa.com",
+            "subdomain_url": "rwa.lionel-feliho.com",
             "description": "RWA metrics and decomposition API.",
-            "docs_url": "https://lionel-feliho-rwa.com/docs",
+            "docs_url": "https://rwa.lionel-feliho.com/docs",
             "github_url": "https://github.com/lionel-feliho/rwa-api",
             "status": "inactive",
             "created_at": "2026-03-02T08:00:00Z",
@@ -712,7 +712,7 @@ API_ENTRY_SUCCESS_RESPONSE_EXAMPLES = [
         value={
             "id": 3,
             "name": "RWA API",
-            "subdomain_url": "lionel-feliho-rwa.com",
+            "subdomain_url": "rwa.lionel-feliho.com",
             "status": "inactive",
         },
         response_only=True,
@@ -722,7 +722,7 @@ API_ENTRY_SUCCESS_RESPONSE_EXAMPLES = [
         value={
             "id": 3,
             "name": "RWA API",
-            "subdomain_url": "lionel-feliho-rwa.com",
+            "subdomain_url": "rwa.lionel-feliho.com",
             "status": "active",
         },
         response_only=True,
